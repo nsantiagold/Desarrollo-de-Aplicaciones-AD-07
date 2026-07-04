@@ -1,5 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
 html {
     height: 100%;
     width: 100%;
   }
+
+body {
+  background-color: wheat;
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  height: 100vh;
+  place-items: center;
+}  
   
+header {
+  display: flex;
+  background-color: beige;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 5px 10px 5px;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header img {
+  height: 40px;
+}  
+
+nav ul{
+  display: flex;
+  justify-content: space-around;
+}
+
+ul li {
+  margin-left: 20px;
+  list-style: none;
+}
+
+li a {
+  text-decoration: none;
+}
+
+main {
+  margin: 10px 5px;
+}
+
+.contenido-principal {
+  align-items: center;
+}
+
+.presentacion {
+  background:linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url('./Pic/gatitos_aa116354-b7d6-4b37-a6d2-d1cdce726eed.jpg') no-repeat center center / cover fixed;
+  text-align: center;
+  color: white;
+  width: 100vh;
+  border-radius: 10px;
+  height: 100vh;
+}
+
+.main-footer {
+    background-color: #502c42;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    width: 100%;
+    line-height: 1.6;
+}
+
+.main-footer a {
+    color: #1abc9c;
+    text-decoration: none;
+}
+
+.main-footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-rights {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #7f8c8d;
+}
