@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+     <!-- Tarea 2: Enlace a la única hoja de estilos del proyecto -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tarea 3: Barra de navegación (Debe ser idéntica en las 3 páginas) -->
+    <nav class="navbar">
+        <div class="nav-logo">MiBlog</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Quiénes Somos</a></li>
+            <li><a href="contact.html" class="active">Contacto</a></li>
+        </ul>
+    </nav>
+        <!-- Contenido principal de la Tarea 7 -->
+    <main class="main-content">
+        <h1>Ponte en contacto con nosotros</h1>
+        <p>Si tienes dudas, sugerencias o quieres colaborar con nuestro equipo, ¡escríbenos!</p>
+
+        <div class="contact-container">
+            <!-- Datos de contacto falsos requeridos -->
+            <div class="contact-info">
+                <h3>Información de Contacto</h3>
+                <p><strong>📞 Teléfono:</strong> +54 11 5555-0123 (Falso)</p>
+                <p><strong>📍 Dirección:</strong> Av. Siempre Viva 742</p>
+                <p><strong>⏰ Horarios:</strong> Lunes a Viernes de 9:00 a 18:00</p>
+            </div>
+
+            <!-- Formulario opcional para mejorar el diseño -->
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('¡Mensaje enviado con éxito (Simulación)!');">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" rows="4" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Tarea 4: Pie de página (Copiar exactamente igual en index.html y about.html) -->
+    <footer class="main-footer">
+        <p><strong>Proyecto:</strong> Simulación SCRUM - Creación de Blog</p>
+        <p><strong>Autores:</strong> Ernesto Nava, Alman Carmona, Santiago López</p>
+        <p><strong>Email de contacto:</strong> <a href="gatitoslocos@blogteam.com">contacto.gatitoslocos@blogteam.com</a></p>
+        <p class="footer-rights">&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+    
+</body>
+</html>

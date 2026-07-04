@@ -2,4 +2,110 @@ html {
     height: 100%;
     width: 100%;
   }
+header {
+  display: flex;
+  background-color: beige;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 5px 10px 5px;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header img {
+  height: 40px;
+}
+
+nav ul{
+  display: flex;
+  justify-content: space-around;
+}
+
+ul li {
+  margin-left: 20px;
+  list-style: none;
+}
+
+li a {
+  text-decoration: none;
+}
+
   
+  /* ==========================================
+   ESTILOS DE LA PÁGINA DE CONTACTO (Tú)
+   ========================================== */
+   /* Tarea 7: Diseño de la sección de Contacto */
+.contact-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-info, .contact-form {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn-submit {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background-color: #219653;
+}
+
+/* Tarea 4: Diseño del Pie de Página */
+.main-footer {
+    background-color: #502c42;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.main-footer a {
+    color: #1abc9c;
+    text-decoration: none;
+}
+
+.main-footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-rights {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #7f8c8d;
+}
